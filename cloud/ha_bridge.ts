@@ -107,7 +107,7 @@ const t2deviceTypes: Record<string, T2Factory> = {
     'F_VB_Y___W.B_2QEUK': F_VB_Y___W_B_2QEUK, // LG F4WV710ATR front-load washer (Vivace V750 10.5kg), same layout as F_V8_Y plus detergent/softener dosing
     'Y_VB_Y___W.B32QEUK': Y_VB_Y___W_B32QEUK, // LG F14R76BSTA front-loading washer
     T1789EFH_F, // LG WT7300CW top-loading washer
-    TLTU7CBP, //LG WT7400CL top-loading washer
+    TLTU7CBP, //LG WT7400CW top-loading washer
     RV13U6AM8W_D_US_WIFI, // LG DLE7300WE dryer
     F3P2CYVAT__, // WM3600HWA front-load washer
     F3L2CYU__, // LG front-load washer
@@ -145,7 +145,6 @@ const t2deviceTypes: Record<string, T2Factory> = {
     RC90V9_AUS: RC90U2_WW, // LG DVH9-09B heat pump dryer (AU), same records, checked against bridged LG cloud state
     RH90V9_WW, // LG RC10V9AV2W heat pump dryer, RC90U2_WW's records with two more courses
     '2RES1VE61NFWA': Dev_2RES1VE600FWC,
-    TLTU7CBP: T1789EFH_F, // LG WT7400CW washer, modelJson lists modelName as T1789EFH_F
 }
 
 class Bridge {
