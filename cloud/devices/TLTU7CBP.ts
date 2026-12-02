@@ -509,7 +509,7 @@ export default class Device extends AABBDevice {
     private lastRecord?: Buffer
 
     private processRecord(buf: Buffer) {
-        const rec = buf.subarray(1)
+        const rec = buf
         this.lastRecord = rec
         const phase = rec[PHASE_OFFSET]
         const isOff = phase === PHASE_OFF
