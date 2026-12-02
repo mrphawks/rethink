@@ -555,6 +555,6 @@ export default class Device extends AABBDevice {
 
     processAABB(buf: Buffer) {
         // 29-byte records; 0xEB is sent after reconnect
-        this.processCommonStatus(buf, 0x20, 29, this.processRecord)
+        this.processEnvelopedStatus(buf, 0x20, 29, this.processRecord)
     }
 }
