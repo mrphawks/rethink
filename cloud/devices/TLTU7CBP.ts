@@ -19,7 +19,7 @@ import { Enum } from '@/util/enum'
 // in the right order across the pause/resume/spin/end captures.
 
 // Offsets below are relative to the record's own 0x19 marker (rec[0]).
-const PHASE_OFFSET = 1
+const PHASE_OFFSET = 21
 // rec[2:4] = [hour][minute], the live countdown. The hour byte is not decoration: a captured 0xE2
 // settings frame carries 01 02 — 62 minutes, which reading the minute byte alone reports as 2.
 const REMAINING_TIME_HOUR_OFFSET = 3
